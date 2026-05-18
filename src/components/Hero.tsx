@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import { Github, Linkedin, Mail, ChevronDown } from 'lucide-react'
+import { Github, Linkedin, Mail, ChevronDown, Download } from 'lucide-react'
 import { Particles } from './Particles'
 import heroBgImg from '../assets/images/hero-bg.jpg'
 
@@ -86,6 +86,14 @@ export function Hero() {
             className="px-8 py-3.5 rounded-full font-semibold border border-gray-700 text-gray-300 hover:border-indigo-500 hover:text-indigo-400 transition-all duration-300 hover:scale-105"
           >
             Get In Touch
+          </a>
+          <a
+            href="/Mudasir_Khan_CV.pdf"
+            download="Mudasir_Khan_CV.pdf"
+            className="group flex items-center gap-2 px-8 py-3.5 rounded-full font-semibold bg-emerald-600/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-600/30 hover:border-emerald-500/50 transition-all duration-300 hover:scale-105"
+          >
+            <Download size={18} />
+            Download CV
           </a>
         </div>
 

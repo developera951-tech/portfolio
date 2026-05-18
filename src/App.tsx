@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef, useCallback } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import './App.css'
 import {
   Github,
@@ -601,7 +601,7 @@ function Projects() {
   const { ref, inView } = useInView()
   const [filter, setFilter] = useState('All')
 
-  const categories = ['All', 'Web', 'Mobile', 'Design']
+  const categories = ['All', 'Web', 'Mobile']
 
   const projects = [
     {
@@ -748,12 +748,9 @@ function Contact() {
   const [formData, setFormData] = useState({ name: '', email: '', subject: '', message: '' })
   const [submitted, setSubmitted] = useState(false)
 
-  const handleChange = useCallback(
-    (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
-      setFormData((prev) => ({ ...prev, [e.target.name]: e.target.value }))
-    },
-    []
-  )
+  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+    setFormData((prev) => ({ ...prev, [e.target.name]: e.target.value }))
+  }
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault()

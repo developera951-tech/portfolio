@@ -1,50 +1,45 @@
-# React + TypeScript + Vite
+# Mudasir Khan - Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio website built with React, TypeScript, and Tailwind CSS featuring beautiful animations and responsive design.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+[View Portfolio](https://portfolio-generator-l8bsdxon.devinapps.com)
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
+- **Frontend:** React 18, TypeScript, Vite
+- **Styling:** Tailwind CSS, CSS Animations
+- **Icons:** Lucide React
+- **Animations:** Intersection Observer API, CSS Keyframes, Canvas Particles
 
-- Configure the top-level `parserOptions` property like this:
+## Features
 
-```js
-export default tseslint.config({
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
+- Animated particle background in hero section
+- Typewriter effect cycling through roles
+- Scroll-triggered animations (fade, slide, scale)
+- Animated skill progress bars and stat counters
+- Filterable project cards (All / Web / Mobile)
+- Glassmorphism UI with gradient effects
+- Fully responsive mobile-first design
+- Contact form with info cards
+
+## Projects
+
+- **MaxVcare App** - Healthcare Marketplace (Flutter + React + Node.js)
+- **Apex Doctor AI** - AI Healthcare Assistant (MERN + Flutter + OpenAI GPT)
+- **Riphah DIMS** - Degree Information System (Flutter + React + PostgreSQL)
+- **CMS-RIC** - College Management System (Flutter + React + MongoDB)
+
+## Getting Started
+
+```bash
+npm install
+npm run dev
 ```
 
-- Replace `tseslint.configs.recommended` to `tseslint.configs.recommendedTypeChecked` or `tseslint.configs.strictTypeChecked`
-- Optionally add `...tseslint.configs.stylisticTypeChecked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and update the config:
+## Build
 
-```js
-// eslint.config.js
-import react from 'eslint-plugin-react'
-
-export default tseslint.config({
-  // Set the react version
-  settings: { react: { version: '18.3' } },
-  plugins: {
-    // Add the react plugin
-    react,
-  },
-  rules: {
-    // other rules...
-    // Enable its recommended rules
-    ...react.configs.recommended.rules,
-    ...react.configs['jsx-runtime'].rules,
-  },
-})
+```bash
+npm run build
 ```

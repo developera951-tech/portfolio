@@ -27,8 +27,6 @@ import project1Img from './assets/images/project1.jpg'
 import project2Img from './assets/images/project2.jpg'
 import project3Img from './assets/images/project3.jpg'
 import project4Img from './assets/images/project4.jpg'
-import project5Img from './assets/images/project5.jpg'
-import project6Img from './assets/images/project6.jpg'
 import heroBgImg from './assets/images/hero-bg.jpg'
 
 /* ─── Intersection Observer Hook ─── */
@@ -607,62 +605,44 @@ function Projects() {
 
   const projects = [
     {
-      title: 'MaxVcare – Healthcare Marketplace',
-      desc: 'Full-stack healthcare platform connecting patients and providers, enabling 10,000+ monthly appointments with Stripe payments and real-time provider matching.',
+      title: 'MaxVcare App – Healthcare Marketplace',
+      desc: 'Full-stack healthcare platform connecting patients and medical providers enabling 10,000+ monthly appointments with Stripe payments, real-time geolocation-based provider matching, and 99.8% transaction success rate.',
       img: project1Img,
       tags: ['Flutter', 'React', 'Node.js', 'MongoDB', 'Stripe'],
-      category: 'Web',
+      categories: ['Mobile', 'Web'],
       link: '#',
       github: '#',
     },
     {
       title: 'Apex Doctor AI – AI Healthcare Assistant',
-      desc: 'AI-powered healthcare advisor with real-time medical guidance, OpenAI GPT integration, and WebSocket-based cross-platform sync supporting 5,000+ concurrent users.',
+      desc: 'AI-powered healthcare advisor with OpenAI GPT integration, streaming responses, WebSocket-based real-time sync across Flutter mobile and React web apps, supporting 5,000+ concurrent users.',
       img: project2Img,
-      tags: ['MERN Stack', 'Flutter', 'OpenAI GPT', 'WebSockets'],
-      category: 'Web',
+      tags: ['Flutter', 'MERN Stack', 'OpenAI GPT', 'WebSockets', 'Firestore'],
+      categories: ['Mobile', 'Web'],
       link: '#',
       github: '#',
     },
     {
       title: 'Riphah DIMS – Degree Information System',
-      desc: 'Enterprise platform managing degree applications and verification for 15,000+ students with multi-level approval workflows and digital signatures.',
+      desc: 'Enterprise platform managing degree applications and verification for 15,000+ students and 500+ faculty with multi-level approval workflows, digital signatures, and real-time analytics dashboard.',
       img: project3Img,
-      tags: ['Flutter', 'React', 'Node.js', 'PostgreSQL'],
-      category: 'Design',
+      tags: ['Flutter', 'React', 'Node.js', 'PostgreSQL', 'Firebase Auth'],
+      categories: ['Mobile', 'Web'],
       link: '#',
       github: '#',
     },
     {
       title: 'CMS-RIC – College Management System',
-      desc: 'End-to-end student lifecycle management covering enrollment, academics, attendance, and administration for 8,000+ students with real-time parent notifications.',
+      desc: 'End-to-end student lifecycle management for 8,000+ students with Flutter apps for students & parents, React admin dashboard, biometric attendance, real-time grade tracking, and automated parent notifications.',
       img: project4Img,
       tags: ['Flutter', 'React', 'Node.js', 'MongoDB', 'Firebase'],
-      category: 'Mobile',
-      link: '#',
-      github: '#',
-    },
-    {
-      title: 'Patient & Provider Mobile App',
-      desc: 'Cross-platform Flutter app with biometric authentication, real-time chat via WebSockets, push notifications, and offline-first architecture using local SQLite sync.',
-      img: project5Img,
-      tags: ['Flutter', 'Dart', 'SQLite', 'WebSockets', 'Firebase'],
-      category: 'Mobile',
-      link: '#',
-      github: '#',
-    },
-    {
-      title: 'Real-Time Attendance Tracker',
-      desc: 'Mobile attendance system with biometric integration, automated parent SMS notifications, batch report generation, and role-based dashboards for teachers and admins.',
-      img: project6Img,
-      tags: ['Flutter', 'Node.js', 'Firebase', 'Riverpod'],
-      category: 'Mobile',
+      categories: ['Mobile', 'Web'],
       link: '#',
       github: '#',
     },
   ]
 
-  const filtered = filter === 'All' ? projects : projects.filter((p) => p.category === filter)
+  const filtered = filter === 'All' ? projects : projects.filter((p) => p.categories.includes(filter))
 
   return (
     <section id="projects" className="py-24 lg:py-32">

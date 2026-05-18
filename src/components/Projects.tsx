@@ -5,6 +5,9 @@ import project1Img from '../assets/images/project1.jpg'
 import project2Img from '../assets/images/project2.jpg'
 import project3Img from '../assets/images/project3.jpg'
 import project4Img from '../assets/images/project4.jpg'
+import project5Img from '../assets/images/project5.jpg'
+import project6Img from '../assets/images/project6.jpg'
+import project7Img from '../assets/images/project7.jpg'
 
 export function Projects() {
   const { ref, inView } = useInView()
@@ -47,6 +50,33 @@ export function Projects() {
       tags: ['Flutter', 'React', 'Node.js', 'MongoDB', 'Firebase'],
       categories: ['Mobile', 'Web'],
       link: '#',
+      github: '#',
+    },
+    {
+      title: 'RHS-HIMS \u2013 Hospital Information Management',
+      desc: 'Hospital information management system for Riphah Health Services streamlining patient records, doctor scheduling, billing, and inventory management across multiple hospital branches.',
+      img: project5Img,
+      tags: ['Flutter', 'Dart', 'Firebase', 'REST APIs'],
+      categories: ['Mobile'],
+      link: 'https://play.google.com/store/apps/developer?id=Muhammad+Siddiq+Ur+Rehman&hl=en',
+      github: '#',
+    },
+    {
+      title: 'RHS-HIMS Revamp \u2013 Next-Gen Hospital System',
+      desc: 'Complete revamp of the RHS-HIMS platform with modern UI/UX, enhanced performance, new modules for lab management and pharmacy, and improved real-time data synchronization.',
+      img: project6Img,
+      tags: ['Flutter', 'Dart', 'Firebase', 'Node.js', 'MVVM'],
+      categories: ['Mobile'],
+      link: 'https://play.google.com/store/apps/developer?id=Muhammad+Siddiq+Ur+Rehman&hl=en',
+      github: '#',
+    },
+    {
+      title: 'HIMS Support \u2013 Employee & Office Management',
+      desc: 'Internal office management app for employee attendance tracking, leave approval workflows, version release management, and team coordination across departments.',
+      img: project7Img,
+      tags: ['Flutter', 'Dart', 'Firebase', 'REST APIs'],
+      categories: ['Mobile'],
+      link: 'https://play.google.com/store/apps/details?id=com.himssupport.itocean.pk&hl=en',
       github: '#',
     },
   ]
